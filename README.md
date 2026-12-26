@@ -29,4 +29,8 @@ This is a working collection of experiments, not a finished package. Several not
 
 Client data and notebook outputs have been removed, and client names replaced with labels such as `client_a`. Notebooks that read those files will not run without your own data. Never commit API keys; load them from environment variables.
 
+## Known issue
+
+The printed R-squared values in three coupon notebooks are not reliable, because the total sum of squares is calculated incorrectly. The fitted curves are not affected. The notebooks are `Coupon_Redemption_Curves.ipynb` and `grocery_example.ipynb` in `Coupon_Redemption/`, and `client_c_Redemption_Curves.ipynb` in `Promo_Forecast/`.
+
 **Stack:** Python, R, PyMC, Stan, Prophet, pandas
